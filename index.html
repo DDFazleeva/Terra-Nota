@@ -1,201 +1,129 @@
+
+Index
+ · HTML
 <!DOCTYPE html>
 <html lang="ru">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Terra Nota — Экономическая география</title>
-    <style>
-        * {
-            margin: 0;
-            padding: 0;
-            box-sizing: border-box;
-        }
-        body {
-            font-family: Georgia, 'Times New Roman', serif;
-            background: #fafaf8;
-            color: #1a1a1a;
-            line-height: 1.7;
-        }
-        header {
-            background: #1a3a2a;
-            color: #fafaf8;
-            padding: 3rem 1rem;
-            text-align: center;
-        }
-        header h1 {
-            font-size: 2.5rem;
-            letter-spacing: 2px;
-            font-weight: normal;
-            margin-bottom: 0.5rem;
-        }
-        header p {
-            font-size: 1.1rem;
-            opacity: 0.85;
-            font-style: italic;
-        }
-        .container {
-            max-width: 820px;
-            margin: 0 auto;
-            padding: 2rem 1.5rem;
-        }
-        .intro {
-            font-size: 1.1rem;
-            margin-bottom: 2.5rem;
-            color: #444;
-        }
-        .module {
-            margin-bottom: 2.5rem;
-        }
-        .module-title {
-            font-size: 1.4rem;
-            color: #1a3a2a;
-            border-bottom: 2px solid #1a3a2a;
-            padding-bottom: 0.4rem;
-            margin-bottom: 1rem;
-        }
-        .topic {
-            display: block;
-            padding: 0.8rem 1rem;
-            margin-bottom: 0.5rem;
-            background: #fff;
-            border-left: 3px solid #1a3a2a;
-            text-decoration: none;
-            color: #1a1a1a;
-            transition: background 0.2s;
-        }
-        .topic:hover {
-            background: #eef3ef;
-        }
-        .topic .num {
-            font-weight: bold;
-            color: #1a3a2a;
-            margin-right: 0.6rem;
-        }
-        .topic .case {
-            display: block;
-            font-size: 0.9rem;
-            color: #666;
-            margin-top: 0.2rem;
-            font-style: italic;
-        }
-        footer {
-            text-align: center;
-            padding: 2rem;
-            color: #888;
-            font-size: 0.9rem;
-            border-top: 1px solid #ddd;
-            margin-top: 2rem;
-        }
-    </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Terra Nota — курс экономической географии</title>
+<meta name="claude:search" content="Главная страница открытого онлайн-курса экономической географии Terra Nota. Программа из четырёх модулей и двадцати тем в тёмно-зелёной гамме.">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--g9:#10261b;--g8:#1a3a2a;--g6:#2f5d45;--g3:#a9c4b0;--paper:#f3f5ef;--card:#fff;--ink:#17241c;--gold:#c9b47a}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--paper);color:var(--ink);font:18px/1.55 "Source Sans 3",system-ui,sans-serif}
+h1,h2{font-family:"Cormorant Garamond",Georgia,serif;text-wrap:balance}
+a{color:inherit}
+a:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.wrap{max-width:1040px;margin:0 auto;padding:0 24px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
 </head>
 <body>
-    <header>
-        <h1>TERRA NOTA</h1>
-        <p><i>Climate Change. Regional Development. International Business.</i></p>
-    </header>
-     <div class="container">
-        <p class="intro">
-            About
-        </p>
-        <div class="module">
-            <h2 class="module-title">Модуль 1. Фундамент. Почему процветание страны «привязано» к месту?</h2>
-            <a class="topic" href="tema-01.html">
-                <span class="num">01</span> Введение: Почему одни страны богаты, а другие бедны?
-                <span class="case">Кейс: Сингапур и ДР Конго</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">02</span> Природные ресурсы: Проклятие или благословение?
-                <span class="case">Кейс: Венесуэла и Норвегия</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">03</span> Климат и сельское хозяйство
-                <span class="case">Кейс: Египет и виноградники Англии</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">04</span> Энергия: Уголь, нефть и солнечный свет
-                <span class="case">Кейс: Алюминий в Исландии</span>
-            </a>
-        </div>
-
-        <div class="module">
-            <h2 class="module-title">Модуль 2. Движение факторов производства</h2>
-            <a class="topic" href="#">
-                <span class="num">05</span> Вода как экономический ресурс
-                <span class="case">Кейс: Нил и плотина Эфиопии</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">06</span> Транспорт и торговля: Как контейнер изменил мир
-                <span class="case">Кейс: Ever Given в Суэцком канале</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">07</span> Города как экономические центры
-                <span class="case">Кейс: Дубай и Бангкок</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">08</span> Рынок недвижимости и джентрификация
-                <span class="case">Кейс: Вильямсбург и Детройт</span>
-            </a>
-        </div>
-
-        <div class="module">
-            <h2 class="module-title">Модуль 3. Люди и цепочки. Как работает глобальная машина?</h2>
-            <a class="topic" href="#">
-                <span class="num">09</span> Миграция: Потоки капитала и рабочей силы
-                <span class="case">Кейс: Филиппины и цифровые кочевники</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">10</span> Глобальные цепочки поставок: Путь смартфона
-                <span class="case">Кейс: iPhone и TSMC</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">11</span> Китай: Как география помогла стать фабрикой мира
-                <span class="case">Кейс: Шэньчжэнь</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">12</span> США: Разрыв между побережьями и ржавым поясом
-                <span class="case">Кейс: Детройт и Сан-Франциско</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">13</span> Европа: Экономика без границ и с долгами
-                <span class="case">Кейс: Германия и Греция</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">14</span> Латинская Америка: Ловушка среднего дохода
-                <span class="case">Кейс: Чили и медь</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">15</span> Африка: Демографический дивиденд или бомба?
-                <span class="case">Кейс: Нигерия и M-Pesa</span>
-            </a>
-        </div>
-
-        <div class="module">
-            <h2 class="module-title">Модуль 4. Будущее. Облик карты завтрашнего дня</h2>
-            <a class="topic" href="#">
-                <span class="num">16</span> Изменение климата: Новые маршруты и переселения
-                <span class="case">Кейс: Северный морской путь и Бангладеш</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">17</span> Деглобализация: Будущее без международной торговли?
-                <span class="case">Кейс: Дефицит чипов в пандемию</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">18</span> Новые ресурсы: Литий и редкоземельные металлы
-                <span class="case">Кейс: Боливия и Китай</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">19</span> Туризм как экономическая география
-                <span class="case">Кейс: Венеция и Таиланд</span>
-            </a>
-            <a class="topic" href="#">
-                <span class="num">20</span> Экономическая география вашего кошелька
-                <span class="case">Кейс: Индекс Биг-Мака и ППС</span>
-            </a>
-        </div>
-    </div>
-
-    <footer>
-        Terra Nota — учебный проект по экономической географии
-    </footer>
+ 
+<style>
+header{position:relative;overflow:hidden;background:var(--g8);color:var(--paper);text-align:center;padding:88px 0 76px}
+header svg{position:absolute;inset:0;width:100%;height:100%;stroke:var(--g3);fill:none;opacity:.16}
+header .wrap{position:relative}
+header h1{font-size:clamp(48px,11vw,112px);letter-spacing:.1em;line-height:1.05;font-weight:600}
+header .sub{margin:18px auto 0;font-size:clamp(17px,2.4vw,22px);color:var(--g3);letter-spacing:.04em}
+header .sub span{display:inline-block;padding:0 4px}
+header .kicker{margin-top:30px;padding-top:22px;border-top:1px solid var(--gold);display:inline-block}
+nav{position:sticky;top:0;z-index:2;background:var(--g9);color:var(--paper)}
+nav ul.wrap{display:flex;flex-wrap:wrap;justify-content:center;gap:4px 28px;list-style:none;padding-top:12px;padding-bottom:12px;font-size:16px}
+nav a{text-decoration:none}
+nav a:hover{color:var(--gold)}
+</style>
+<header>
+  <svg viewBox="0 0 1200 400" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <path d="M-20 90C120 30 230 170 370 120S560 10 700 70s260 110 520-20"/>
+    <path d="M-20 130C130 80 220 220 390 165S570 55 690 115s280 110 530-10"/>
+    <path d="M-20 175C140 135 220 265 410 215s180-110 290-55 300 110 520 5"/>
+    <path d="M-20 320C160 230 300 390 480 320s250-90 380-20 220 30 360-50"/>
+    <path d="M-20 365C170 290 290 430 500 365s240-80 360-20 230 40 360-35"/>
+    <ellipse cx="1030" cy="190" rx="36" ry="20"/><ellipse cx="1030" cy="190" rx="78" ry="46"/><ellipse cx="1030" cy="190" rx="124" ry="76"/>
+  </svg>
+  <div class="wrap">
+    <h1>TERRA NOTA</h1>
+    <p class="sub" lang="en"><span>Climate Change.</span> <span>Regional Development.</span> <span>International Business.</span></p>
+    <p class="kicker">Открытый онлайн-курс экономической географии</p>
+  </div>
+</header>
+<nav aria-label="Модули курса">
+  <ul class="wrap">
+    <li><a href="#m1">Модуль 1</a></li><li><a href="#m2">Модуль 2</a></li><li><a href="#m3">Модуль 3</a></li><li><a href="#m4">Модуль 4</a></li>
+  </ul>
+</nav>
+ 
+<style>
+main.wrap{padding-top:56px;padding-bottom:72px}
+main>h2{font-size:clamp(34px,6vw,44px);line-height:1.15;color:var(--g8);margin-bottom:8px}
+.count{color:var(--g6);margin-bottom:36px}
+.module{display:grid;grid-template-columns:300px 1fr;gap:36px;padding:40px 0;border-top:2px solid var(--g8);scroll-margin-top:56px}
+.module .num{color:var(--g6);font-weight:600}
+.module h2{font-size:32px;line-height:1.15;color:var(--g8);margin-top:6px}
+.topics{list-style:none;background:var(--card);border-radius:6px;border:1px solid #d5ded4}
+.topics li{display:grid;grid-template-columns:52px 1fr;gap:12px;padding:16px 22px;border-bottom:1px solid #e3e9e1}
+.topics li:last-child{border-bottom:0}
+.topics b{font:700 30px/1 "Cormorant Garamond",Georgia,serif;color:var(--g6);font-variant-numeric:lining-nums tabular-nums}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+@media (max-width:760px){.module{grid-template-columns:1fr;gap:20px}.topics li{padding:14px 16px;grid-template-columns:40px 1fr}}
+</style>
+<main class="wrap">
+  <h2>Содержание курса</h2>
+  <p class="count">4 модуля · 20 тем</p>
+ 
+  <section class="module" id="m1">
+    <div><p class="num">Модуль 1</p><h2>Фундамент. Почему процветание страны «привязано» к месту?</h2></div>
+    <ol class="topics">
+      <li><b><span class="sr">Тема </span>1</b><span>Введение в экономическую географию: Почему одни страны богаты, а другие бедны?</span></li>
+      <li><b><span class="sr">Тема </span>2</b><span>Природные ресурсы: Проклятие или благословение?</span></li>
+      <li><b><span class="sr">Тема </span>3</b><span>Климат и сельское хозяйство: Как климатические зоны определяют рынки?</span></li>
+    </ol>
+  </section>
+ 
+  <section class="module" id="m2">
+    <div><p class="num">Модуль 2</p><h2>Движение факторов производства</h2></div>
+    <ol class="topics" start="4">
+      <li><b><span class="sr">Тема </span>4</b><span>Энергия: Уголь, нефть и солнечный свет как факторы размещения производства.</span></li>
+      <li><b><span class="sr">Тема </span>5</b><span>Вода как экономический ресурс: «Прозрачное золото».</span></li>
+      <li><b><span class="sr">Тема </span>6</b><span>Транспорт и торговля: Как контейнер изменил мир?</span></li>
+      <li><b><span class="sr">Тема </span>7</b><span>Города как экономические центры: Агломерации и города-государства.</span></li>
+      <li><b><span class="sr">Тема </span>8</b><span>Рынок недвижимости и «Джентрификация».</span></li>
+    </ol>
+  </section>
+ 
+  <section class="module" id="m3">
+    <div><p class="num">Модуль 3</p><h2>Люди и цепочки. Как работает глобальная машина?</h2></div>
+    <ol class="topics" start="9">
+      <li><b><span class="sr">Тема </span>9</b><span>Миграция: Потоки капитала и рабочей силы.</span></li>
+      <li><b><span class="sr">Тема </span>10</b><span>Глобальные цепочки поставок: Путь вашего смартфона.</span></li>
+      <li><b><span class="sr">Тема </span>11</b><span>Китай: Как география помогла стать «фабрикой мира»?</span></li>
+      <li><b><span class="sr">Тема </span>12</b><span>США: Экономический разрыв между побережьями и «ржавым поясом».</span></li>
+      <li><b><span class="sr">Тема </span>13</b><span>Европа: Экономика без внутренних границ (и с долгами).</span></li>
+      <li><b><span class="sr">Тема </span>14</b><span>Латинская Америка: Ловушка среднего дохода и зависимость от сырья.</span></li>
+      <li><b><span class="sr">Тема </span>15</b><span>Африка: Демографический дивиденд или демографическая бомба?</span></li>
+    </ol>
+  </section>
+ 
+  <section class="module" id="m4">
+    <div><p class="num">Модуль 4</p><h2>Будущее. Облик карты завтрашнего дня</h2></div>
+    <ol class="topics" start="16">
+      <li><b><span class="sr">Тема </span>16</b><span>Изменение климата: Новые торговые маршруты и переселение народов.</span></li>
+      <li><b><span class="sr">Тема </span>17</b><span>Деглобализация: Будущее без международной торговли?</span></li>
+      <li><b><span class="sr">Тема </span>18</b><span>Новые ресурсы: Редкоземельные металлы и литий.</span></li>
+      <li><b><span class="sr">Тема </span>19</b><span>Туризм как экономическая география.</span></li>
+      <li><b><span class="sr">Тема </span>20</b><span>Экономическая география вашего кошелька (ППС, стоимость жизни).</span></li>
+    </ol>
+  </section>
+</main>
+ 
+<style>
+footer{background:var(--g9);color:var(--g3);text-align:center;padding:28px 24px;font-size:16px}
+</style>
+<footer>Terra Nota · Открытый онлайн-курс экономической географии</footer>
 </body>
 </html>
